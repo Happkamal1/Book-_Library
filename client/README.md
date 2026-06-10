@@ -1,8 +1,27 @@
-# React + Vite
+# BookVault — Digital Reading Library
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium book reading platform built with React, TypeScript, and Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Browse free and paid books
+- Download free sample chapters
+- Buy books and add to cart
+- Place orders with delivery address
+- Search, filter, and browse by genre
+- Dark / light theme
+- Responsive design
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
